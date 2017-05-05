@@ -31,7 +31,7 @@
 
 - The full volume considered will have 1800 images. 
 
-The reason only 1800 images are used is to be able to fit all of the images into memory (whole volume is 28.125GB) for visualisation. 
+The reason only 1800 images are used is to be able to fit all of the images into memory on a workstation with 32GB RAM (whole volume is 28.125GB) for visualisation. 
 For volumes larger than available memory something called a _virtual stack_ will be used, however that will not be part of the initial implementation.
 
 - Pixels per image: 4,194,304
