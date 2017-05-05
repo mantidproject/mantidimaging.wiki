@@ -1,3 +1,12 @@
+<!-- TOC -->
+
+- [Requirements](#requirements)
+    - [Requirements for GUI](#requirements-for-gui)
+    - [Requirements for CORE](#requirements-for-core)
+- [Guidelines](#guidelines)
+
+<!-- /TOC -->
+
 # Requirements
 - Main language Python
 - Future interfacing with C++
