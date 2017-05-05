@@ -17,6 +17,7 @@
 - Save out data
 - Selecting Region of Interest
 - Apply filters to a single slice or the whole loaded data
+- Image and volume calculator (operations: add, subtract, divide, multiply)
 - Reconstruct a single slice or the whole loaded data
 - Calculating and visualising a histogram of the Region of Interest
   - Histogram for the current slice
@@ -75,4 +76,5 @@ This shares _all_ steps with the previous use case section, but has an additiona
 2. Load all angles, but only _specific_ energy levels from _each_ angle.
 3. Load only specific angles, and all energy levels per angle.
 4. Load only specific angles and only _specific_ energy levels per angle.
-5. At any point save out the aggregated images.
+5. Perform volume calculations (subtract, divide)
+6. At any point save out rebinned (aggregated) images.
