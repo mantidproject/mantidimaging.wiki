@@ -23,6 +23,7 @@
 - COR calculation + manual tailoring
 - Aggregate mode exposed
 - Reconstruction tools support
+- Image and volume calculations (add, subtract, divide, multiply), should either be done with numpy ndarrays, or in parallel (for bigger stacks might need to be parallel)
 
 ## Requirements for GUI
 - Must use MVP pattern.
