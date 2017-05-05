@@ -1,7 +1,7 @@
 <!-- TOC -->
 
 - [High Level Requirements](#high-level-requirements)
-- [Use Cases](#use-cases--general-usage-)
+- [Use Cases](#use-cases)
     - [Loading data](#loading-data)
     - [Image Processing](#image-processing)
     - [Finding Center of Rotation and Tilt](#finding-center-of-rotation-and-tilt)
