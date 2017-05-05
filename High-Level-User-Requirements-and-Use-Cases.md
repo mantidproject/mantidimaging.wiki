@@ -1,7 +1,7 @@
 <!-- TOC -->
 
 - [High Level Requirements](#high-level-requirements)
-- [Use Cases ( General usage )](#use-cases--general-usage-)
+- [Use Cases](#use-cases--general-usage-)
     - [Loading data](#loading-data)
     - [Image Processing](#image-processing)
     - [Finding Center of Rotation and Tilt](#finding-center-of-rotation-and-tilt)
@@ -23,7 +23,7 @@
   - Histogram for the same Region of interest of the whole loaded data
 - Remote submission to a cluster
 
-# Use Cases ( General usage )
+# Use Cases
 
 - Load assumes **both loading and visualising** the image volume!
 
